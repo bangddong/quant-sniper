@@ -1,0 +1,171 @@
+{
+  "mode": "demo",
+  "strategy": "trend",
+  "trend_plan": {
+    "week": "2026-11-30",
+    "targets": {
+      "BTCUSDT": 0.0,
+      "ETHUSDT": 0.0
+    },
+    "computed_at": "2026-12-02T04:23:48.751577+00:00",
+    "entered": [],
+    "trimmed": []
+  },
+  "now": "2026-12-05T21:43:55.704061+00:00",
+  "status": "running",
+  "entry_allowed": true,
+  "halts": [],
+  "feed_connected": true,
+  "feed_error": "ConnectionClosedOK: received 1001 (going away); then sent 1001 (going away)",
+  "last_quote_at": "2026-12-05T21:43:54.108539+00:00",
+  "last_account_sync": "2026-12-05T21:43:55.704061+00:00",
+  "last_loop_at": "2026-12-05T21:43:55.704061+00:00",
+  "commit": "8c7cd65",
+  "universe_date": "2026-12-05",
+  "universe": [
+    {
+      "symbol": "BTCUSDT",
+      "price": 43785.06,
+      "max_qty": 0.00391,
+      "eligible": true,
+      "reason": ""
+    },
+    {
+      "symbol": "ETHUSDT",
+      "price": 1341.15,
+      "max_qty": 0.1277,
+      "eligible": true,
+      "reason": ""
+    }
+  ],
+  "signal_progress": [],
+  "entries_not_evaluated_reason": null,
+  "equity": 979.22492129,
+  "cash": 979.22492129,
+  "starting_capital": 1000.0,
+  "drawdown_pct": 2.24625062,
+  "daily_return_pct": 0.0,
+  "size_multiplier": 1.0,
+  "open_risk_pct": 0.0,
+  "free_slots": 3,
+  "positions": [],
+  "unmanaged_assets": [
+    "BNB",
+    "BTC",
+    "USDC"
+  ],
+  "protective_stops_enabled": true,
+  "metrics": {
+    "24h": {
+      "api_total": 2610,
+      "api_failed": 0,
+      "api_fail_rate": 0.0,
+      "api_transient": 0,
+      "api_permanent": 0,
+      "orders_sent": 0,
+      "orders_rejected": 0,
+      "orders_unconfirmed": 0,
+      "orders_partial": 0,
+      "feed_reconnects": 1,
+      "feed_down_seconds": 30.008802,
+      "halt_seconds": {},
+      "offline_seconds": 0,
+      "loops_ok": 2608,
+      "loops_failed": 0,
+      "uptime_pct": 100.0,
+      "restarts": 0
+    },
+    "7d": {
+      "api_total": 20760,
+      "api_failed": 0,
+      "api_fail_rate": 0.0,
+      "api_transient": 0,
+      "api_permanent": 0,
+      "orders_sent": 0,
+      "orders_rejected": 0,
+      "orders_unconfirmed": 0,
+      "orders_partial": 0,
+      "feed_reconnects": 1,
+      "feed_down_seconds": 90.008802,
+      "halt_seconds": {
+        "recon_mismatch": 90.026904
+      },
+      "offline_seconds": 426600.782165,
+      "loops_ok": 10719,
+      "loops_failed": 0,
+      "uptime_pct": 53.9,
+      "restarts": 1
+    },
+    "all": {
+      "api_total": 29900,
+      "api_failed": 0,
+      "api_fail_rate": 0.0,
+      "api_transient": 0,
+      "api_permanent": 0,
+      "orders_sent": 3,
+      "orders_rejected": 0,
+      "orders_unconfirmed": 0,
+      "orders_partial": 0,
+      "feed_reconnects": 1,
+      "feed_down_seconds": 450.440411,
+      "halt_seconds": {
+        "feed_stale": 180.05153,
+        "recon_mismatch": 90.026904
+      },
+      "offline_seconds": 426600.782165,
+      "loops_ok": 16690,
+      "loops_failed": 0,
+      "uptime_pct": 53.14,
+      "restarts": 10
+    }
+  },
+  "returns": {
+    "1d": {
+      "bot": 0.0,
+      "btc": -3.79,
+      "base_day": "2026-12-04"
+    },
+    "7d": {
+      "bot": null,
+      "btc": null,
+      "base_day": null
+    },
+    "30d": {
+      "bot": null,
+      "btc": null,
+      "base_day": null
+    },
+    "all": {
+      "bot": -2.08,
+      "btc": -27.58,
+      "base_day": "2026-11-25"
+    },
+    "start": {
+      "bot": -2.07750787,
+      "btc": null,
+      "base_day": "2026-11-25",
+      "kind": "initial"
+    }
+  },
+  "weekly_equity": [],
+  "performance_stats": {
+    "closed": 3,
+    "win_rate": 0.0,
+    "avg_win_pct": null,
+    "avg_loss_pct": -8.71848306,
+    "profit_factor": 0.0,
+    "max_loss_streak": 3,
+    "total_net_pnl": -20.77507871,
+    "total_fees_usdt": 0.3434045,
+    "fees_unpriced_assets": [],
+    "avg_slippage_pct": -0.00058638,
+    "max_drawdown_pct": 2.07750787,
+    "by_strategy": {
+      "rsi_recovery": {
+        "closed": 3,
+        "win_rate": 0.0,
+        "avg_return_pct": -8.71848306
+      }
+    }
+  }
+}
