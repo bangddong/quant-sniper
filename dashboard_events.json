@@ -1,0 +1,51 @@
+[
+  {
+    "type": "SYSTEM",
+    "symbol": "",
+    "reason": "추세 주간 판단(2026-12-07): BTCUSDT 보유 안 함, ETHUSDT 보유 안 함",
+    "timestamp": "2026-12-07T00:00:20+00:00",
+    "count": 1
+  },
+  {
+    "type": "RISK",
+    "symbol": "",
+    "reason": "계좌 조회 실패: network error: URLError: [Errno 65] No route to host",
+    "timestamp": "2026-12-07T18:47:10+00:00",
+    "count": 1
+  },
+  {
+    "type": "SYSTEM",
+    "symbol": "",
+    "reason": "중단 해제: account_fetch",
+    "timestamp": "2026-12-07T18:47:40+00:00",
+    "count": 1
+  },
+  {
+    "type": "RISK",
+    "symbol": "",
+    "reason": "계좌 조회 실패: network error: URLError: timed out",
+    "timestamp": "2026-12-10T09:44:44+00:00",
+    "count": 1
+  },
+  {
+    "type": "RISK",
+    "symbol": "",
+    "reason": "BTCUSDT 시세 없음",
+    "timestamp": "2026-12-10T09:44:44+00:00",
+    "count": 1
+  },
+  {
+    "type": "SYSTEM",
+    "symbol": "",
+    "reason": "중단 해제: account_fetch",
+    "timestamp": "2026-12-10T10:16:15+00:00",
+    "count": 1
+  },
+  {
+    "type": "SYSTEM",
+    "symbol": "",
+    "reason": "중단 해제: feed_stale",
+    "timestamp": "2026-12-10T10:17:15+00:00",
+    "count": 1
+  }
+]
