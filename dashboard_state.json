@@ -1,0 +1,186 @@
+{
+  "mode": "demo",
+  "strategy": "trend",
+  "trend_plan": {
+    "week": "2026-12-21",
+    "targets": {
+      "BTCUSDT": 0.0,
+      "ETHUSDT": 0.0
+    },
+    "computed_at": "2026-12-21T00:00:26.380846+00:00",
+    "entered": [],
+    "trimmed": []
+  },
+  "now": "2026-12-26T23:05:49.718232+00:00",
+  "status": "running",
+  "entry_allowed": true,
+  "halts": [],
+  "feed_connected": true,
+  "feed_error": "ConnectionClosedOK: received 1001 (going away); then sent 1001 (going away)",
+  "last_quote_at": "2026-12-26T23:05:48.105014+00:00",
+  "last_account_sync": "2026-12-26T23:05:49.718232+00:00",
+  "last_loop_at": "2026-12-26T23:05:49.718232+00:00",
+  "commit": "8c7cd65",
+  "universe_date": "2026-12-26",
+  "universe": [
+    {
+      "symbol": "BTCUSDT",
+      "price": 49301.23,
+      "max_qty": 0.00347,
+      "eligible": true,
+      "reason": ""
+    },
+    {
+      "symbol": "ETHUSDT",
+      "price": 1576.34,
+      "max_qty": 0.1087,
+      "eligible": true,
+      "reason": ""
+    }
+  ],
+  "signal_progress": [],
+  "entries_not_evaluated_reason": null,
+  "equity": 979.22492129,
+  "cash": 979.22492129,
+  "starting_capital": 1000.0,
+  "drawdown_pct": 2.24625062,
+  "daily_return_pct": 0.0,
+  "size_multiplier": 1.0,
+  "open_risk_pct": 0.0,
+  "free_slots": 3,
+  "positions": [],
+  "unmanaged_assets": [
+    "BNB",
+    "BTC",
+    "USDC"
+  ],
+  "protective_stops_enabled": true,
+  "metrics": {
+    "24h": {
+      "api_total": 2774,
+      "api_failed": 0,
+      "api_fail_rate": 0.0,
+      "api_transient": 0,
+      "api_permanent": 0,
+      "orders_sent": 0,
+      "orders_rejected": 0,
+      "orders_unconfirmed": 0,
+      "orders_partial": 0,
+      "feed_reconnects": 0,
+      "feed_down_seconds": 0,
+      "halt_seconds": {},
+      "offline_seconds": 0,
+      "loops_ok": 2772,
+      "loops_failed": 0,
+      "uptime_pct": 100.0,
+      "restarts": 0
+    },
+    "7d": {
+      "api_total": 20075,
+      "api_failed": 6,
+      "api_fail_rate": 0.03,
+      "api_transient": 6,
+      "api_permanent": 0,
+      "orders_sent": 0,
+      "orders_rejected": 0,
+      "orders_unconfirmed": 0,
+      "orders_partial": 0,
+      "feed_reconnects": 2,
+      "feed_down_seconds": 0,
+      "halt_seconds": {},
+      "offline_seconds": 0,
+      "loops_ok": 20048,
+      "loops_failed": 0,
+      "uptime_pct": 99.98,
+      "restarts": 0
+    },
+    "all": {
+      "api_total": 90590,
+      "api_failed": 72,
+      "api_fail_rate": 0.08,
+      "api_transient": 72,
+      "api_permanent": 0,
+      "orders_sent": 3,
+      "orders_rejected": 0,
+      "orders_unconfirmed": 0,
+      "orders_partial": 0,
+      "feed_reconnects": 290,
+      "feed_down_seconds": 2401.566393,
+      "halt_seconds": {
+        "feed_stale": 2131.177512,
+        "recon_mismatch": 90.026904,
+        "account_fetch": 1921.111889
+      },
+      "offline_seconds": 426600.782165,
+      "loops_ok": 77319,
+      "loops_failed": 0,
+      "uptime_pct": 84.0,
+      "restarts": 10
+    }
+  },
+  "returns": {
+    "1d": {
+      "bot": 0.0,
+      "btc": -1.21,
+      "base_day": "2026-12-25"
+    },
+    "7d": {
+      "bot": 0.0,
+      "btc": 4.73,
+      "base_day": "2026-12-19"
+    },
+    "30d": {
+      "bot": null,
+      "btc": null,
+      "base_day": null
+    },
+    "all": {
+      "bot": -2.08,
+      "btc": -18.45,
+      "base_day": "2026-11-25"
+    },
+    "start": {
+      "bot": -2.07750787,
+      "btc": null,
+      "base_day": "2026-11-25",
+      "kind": "initial"
+    }
+  },
+  "weekly_equity": [
+    {
+      "day": "2026-12-06",
+      "equity": 979.22492129,
+      "return_pct": null
+    },
+    {
+      "day": "2026-12-13",
+      "equity": 979.22492129,
+      "return_pct": 0.0
+    },
+    {
+      "day": "2026-12-20",
+      "equity": 979.22492129,
+      "return_pct": 0.0
+    }
+  ],
+  "performance_stats": {
+    "closed": 3,
+    "win_rate": 0.0,
+    "avg_win_pct": null,
+    "avg_loss_pct": -8.71848306,
+    "profit_factor": 0.0,
+    "max_loss_streak": 3,
+    "total_net_pnl": -20.77507871,
+    "total_fees_usdt": 0.3434045,
+    "fees_unpriced_assets": [],
+    "avg_slippage_pct": -0.00058638,
+    "max_drawdown_pct": 2.07750787,
+    "by_strategy": {
+      "rsi_recovery": {
+        "closed": 3,
+        "win_rate": 0.0,
+        "avg_return_pct": -8.71848306
+      }
+    }
+  }
+}
